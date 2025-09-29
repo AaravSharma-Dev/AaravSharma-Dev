@@ -17,18 +17,13 @@ Docker · PostgreSQL · CI/CD · TypeScript
 - **Databases:** PostgreSQL, SQLite
 - **Tools:** Git, GitHub, VS Code, Docker
 
-## 🛠 Featured projects
-- **ProjectName1** — Short 1-line description.  
-  Repo: `github.com/your-username/projectname1` • Demo: link or GIF/screenshots
-- **ProjectName2** — Short 1-line description.  
-  Repo: `github.com/your-username/projectname2`
 
 > Want to see code? Check my pinned repos below.
 
 ## 📫 How to reach me
-- Email: `your-email@example.com`  
-- LinkedIn: `https://www.linkedin.com/in/your-linkedin/`  
-- Portfolio: `https://your-portfolio.com` (optional)
+- Email: indaaravsharma@gmail.com  
+- LinkedIn: https://x.com/AaravSharma1077
+- Instagram: https://www.instagram.com/aarav_sharma1077/
 
 ---
 
